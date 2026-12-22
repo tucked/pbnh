@@ -5,7 +5,7 @@ name = "pypi"
 
 [packages]
 click = {version = ">=8.1"}
-docutils = {version = ">=0.18"}
+docutils = {version = ">=0.23.1"}
 flask = {version = ">=2.0"}
 gunicorn = {version = ">=20.1"}
 myst-docutils = {version = ">=5.1"}
